@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "question": "What is the capital of France?",
+    "options": ["Berlin", "Madrid", "Paris", "Lisbon"],
+    "answer": [2]
+  },
+  {
+    "id": 2,
+    "question": "Select JavaScript frameworks from the following:",
+    "options": ["React", "Laravel", "Vue", "Django"],
+    "answer": [0, 2]
+  },
+  {
+    "id": 3,
+    "question": "Which of the following are programming languages?",
+    "options": ["HTML", "JavaScript", "CSS", "Python"],
+    "answer": [1, 3]
+  },
+  {
+    "id": 4,
+    "question": "What does CSS stand for?",
+    "options": ["Computer Style Sheets", "Creative Style Sheets", "Cascading Style Sheets", "Colorful Style Sheets"],
+    "answer": [2]
+  },
+  {
+    "id": 5,
+    "question": "Which HTTP methods are commonly used in REST APIs?",
+    "options": ["GET", "POST", "PUT", "DELETE"],
+    "answer": [0, 1, 2, 3]
+  },
+  {
+    "id": 6,
+    "question": "What is the latest version of JavaScript?",
+    "options": ["ES5", "ES6", "ES2023", "ES2024"],
+    "answer": [3]
+  },
+  {
+    "id": 7,
+    "question": "Which are valid React hooks?",
+    "options": ["useState", "useEffect", "useContext", "useRouter"],
+    "answer": [0, 1, 2]
+  },
+  {
+    "id": 8,
+    "question": "What is the purpose of package.json?",
+    "options": ["Store project metadata", "Define dependencies", "Configure scripts", "All of the above"],
+    "answer": [3]
+  },
+  {
+    "id": 9,
+    "question": "Which databases are NoSQL?",
+    "options": ["MongoDB", "PostgreSQL", "Redis", "MySQL"],
+    "answer": [0, 2]
+  },
+  {
+    "id": 10,
+    "question": "What is the virtual DOM in React?",
+    "options": [
+      "A copy of the real DOM",
+      "A JavaScript representation of the DOM",
+      "A faster version of DOM",
+      "None of the above"
+    ],
+    "answer": [1]
+  }
+]
